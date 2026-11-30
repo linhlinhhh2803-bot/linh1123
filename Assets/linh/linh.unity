@@ -4663,7 +4663,7 @@ MonoBehaviour:
   m_text: ver 0.0
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: c2a6d7a5a2577754aafc9ae473742d20, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4709,7 +4709,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5578,9 +5578,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.09676232
+    x: 0.00022798435
     y: 0
-    width: 0.80647534
+    width: 0.999544
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -5867,10 +5867,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Start Game
+  m_text: "\u958B\u59CB\u6E38\u6232"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: c2a6d7a5a2577754aafc9ae473742d20, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 547fc5b3f49b129498da0ea54818fa50, type: 2}
+  m_sharedMaterial: {fileID: 6341190353331295926, guid: 547fc5b3f49b129498da0ea54818fa50, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5916,7 +5916,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -25590,7 +25590,7 @@ MonoBehaviour:
   m_text: Config
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: c2a6d7a5a2577754aafc9ae473742d20, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -25636,7 +25636,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -26303,7 +26303,7 @@ MonoBehaviour:
   m_text: Load
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: c2a6d7a5a2577754aafc9ae473742d20, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -26349,7 +26349,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -26871,7 +26871,7 @@ MonoBehaviour:
   m_text: Gallery
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: c2a6d7a5a2577754aafc9ae473742d20, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 4a55c88311e146142b509345b7b797cf, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -26917,7 +26917,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -28000,9 +28000,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.09676232
+    x: 0.00022798435
     y: 0
-    width: 0.80647534
+    width: 0.999544
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -30812,7 +30812,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1733304332
 RectTransform:
   m_ObjectHideFlags: 0
