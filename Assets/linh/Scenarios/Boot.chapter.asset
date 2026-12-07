@@ -56,7 +56,15 @@ MonoBehaviour:
       - 
       - .5
       - 
-      - nu1.png
+      - nu2.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/nu1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -72,7 +80,15 @@ MonoBehaviour:
       - 
       - .5
       - 
-      - nu2.png
+      - nu5.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/nu3
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -88,7 +104,15 @@ MonoBehaviour:
       - 
       - .5
       - 
-      - nam3.png
+      - nam2.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/nam1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,12 +129,20 @@ MonoBehaviour:
       - .5
       - 
       - nam5.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/nam3
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/linh/Scenarios/linh.xls:Character
     type: 1
-    textLength: 239
+    textLength: 273
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: fcb0b4cedfc337e48af7b331cee1dd44, type: 3}
   - rows:
@@ -166,9 +198,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - Event/meo
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/linh/Scenarios/linh.xls:Texture
     type: 1
-    textLength: 152
+    textLength: 176
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: fcb0b4cedfc337e48af7b331cee1dd44, type: 3}
   - rows:
@@ -411,9 +458,29 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM1
+      - BGM2
+      - Bgm
+      - BGM1.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - BGM2
+      - BGM3
+      - Bgm
+      - BGM1.mp4
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/linh/Scenarios/linh.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 75
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: fcb0b4cedfc337e48af7b331cee1dd44, type: 3}
   - rows:
