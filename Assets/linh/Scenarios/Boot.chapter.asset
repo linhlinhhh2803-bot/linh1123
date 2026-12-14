@@ -213,9 +213,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/linh/Scenarios/linh.xls:Texture
     type: 1
-    textLength: 176
+    textLength: 187
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: fcb0b4cedfc337e48af7b331cee1dd44, type: 3}
   - rows:
